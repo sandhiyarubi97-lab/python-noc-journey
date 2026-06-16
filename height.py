@@ -1,0 +1,6 @@
+name=input("enter your name:")
+print("hello" + " " ,name)
+height=float(input("what is your height:"))
+height_inches = "{:.3f}".format(height/2.54)
+print("you are" +" ", str(height) +"cm")
+print("you are" + " " ,height_inches , " " ,"inches tall")

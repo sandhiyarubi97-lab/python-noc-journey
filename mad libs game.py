@@ -1,0 +1,6 @@
+color = input("enter the color:")
+plural_noun = input("enter the plural_noun:")
+celebrity = input("enter the celebrity:")
+print("roses are " + color)
+print(plural_noun + " " "are violet")
+print(celebrity + " " "is cool")
